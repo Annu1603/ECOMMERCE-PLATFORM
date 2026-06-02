@@ -1,4 +1,4 @@
-<h1 align="center">E-Commerce Store 🛒</h1>
+<h1 align="centeEACT-MERN-ECOMMERCE 🛒</h1>
 
 ![Demo App](/frontend/public/screenshot-for-readme.png)
 
@@ -7,7 +7,6 @@
 About This Course:
 
 -   🚀 Project Setup
--   🗄️ MongoDB & Redis Integration
 -   💳 Stripe Payment Setup
 -   🔐 Robust Authentication System
 -   🔑 JWT with Refresh/Access Tokens
@@ -23,7 +22,6 @@ About This Course:
 -   🛒 Cart & Checkout Process
 -   🔒 Security
 -   🛡️ Data Protection
--   🚀Caching with Redis
 -   ⌛ And a lot more...
 
 ### Setup .env file
@@ -32,7 +30,7 @@ About This Course:
 PORT=5000
 MONGO_URI=your_mongo_uri
 
-UPSTASH_REDIS_URL=your_redis_url
+
 
 ACCESS_TOKEN_SECRET=your_access_token_secret
 REFRESH_TOKEN_SECRET=your_refresh_token_secret
