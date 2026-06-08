@@ -4,6 +4,34 @@ A modern full-stack E-Commerce web application built using the MERN Stack (Mongo
 
 The platform allows users to browse products, create accounts, authenticate securely, manage carts, and complete purchases through a clean and responsive interface.
 
+---
+
+## 🚀 Live Demo
+
+Frontend: https://your-vercel-link.vercel.app
+
+---
+
+## 📸 Application Screenshots
+
+### 🏠 Home Page
+
+![Home Page](./screenshots/home-page.png)
+
+### 👤 User Registration
+
+![Register](./screenshots/register-page.png)
+
+### 🔐 User Login
+
+![Login](./screenshots/login-page.png)
+
+### 🛒 Shopping Cart
+
+![Cart](./screenshots/cart-page.png)
+
+---
+
 ## ✨ Features
 
 ### User Features
