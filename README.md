@@ -1,36 +1,72 @@
-<h1 align="centeEACT-MERN-ECOMMERCE 🛒</h1>
+# 🛒 E-Commerce Store
 
-![Demo App](/frontend/public/screenshot-for-readme.png)
+A modern full-stack E-Commerce web application built using the MERN Stack (MongoDB, Express.js, React.js, Node.js).
 
-[Video Tutorial on Youtube](https://youtu.be/sX57TLIPNx8)
+The platform allows users to browse products, create accounts, authenticate securely, manage carts, and complete purchases through a clean and responsive interface.
 
-About This Course:
+## ✨ Features
 
--   🚀 Project Setup
--   💳 Stripe Payment Setup
--   🔐 Robust Authentication System
--   🔑 JWT with Refresh/Access Tokens
--   📝 User Signup & Login
--   🛒 E-Commerce Core
--   📦 Product & Category Management
--   🛍️ Shopping Cart Functionality
--   💰 Checkout with Stripe
--   🏷️ Coupon Code System
--   👑 Admin Dashboard
--   📊 Sales Analytics
--   🎨 Design with Tailwind
--   🛒 Cart & Checkout Process
--   🔒 Security
--   🛡️ Data Protection
--   ⌛ And a lot more...
+### User Features
 
-### Setup .env file
+- User Registration
+- Secure Login Authentication
+- JWT Authentication
+- Product Browsing
+- Category Filtering
+- Shopping Cart Management
+- Responsive UI
+- Secure Checkout Flow
 
-```bash
+### Admin Features
+
+- Product Management
+- Category Management
+- Order Management
+- Dashboard Analytics
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- React.js
+- Redux Toolkit
+- Tailwind CSS
+- Axios
+
+### Backend
+
+- Node.js
+- Express.js
+
+### Database
+
+- MongoDB
+
+### Authentication
+
+- JWT
+- Refresh Tokens
+
+### Media Storage
+
+- Cloudinary
+
+### Payments
+
+- Stripe
+
+---
+
+## ⚙️ Environment Variables
+
+Create a .env file:
+
+```env
 PORT=5000
-MONGO_URI=your_mongo_uri
 
-
+MONGO_URI=your_mongodb_uri
 
 ACCESS_TOKEN_SECRET=your_access_token_secret
 REFRESH_TOKEN_SECRET=your_refresh_token_secret
@@ -40,18 +76,7 @@ CLOUDINARY_API_KEY=your_api_key
 CLOUDINARY_API_SECRET=your_api_secret
 
 STRIPE_SECRET_KEY=your_stripe_secret_key
+
 CLIENT_URL=http://localhost:5173
+
 NODE_ENV=development
-```
-
-### Run this app locally
-
-```shell
-npm run build
-```
-
-### Start the app
-
-```shell
-npm run start
-```
